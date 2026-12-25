@@ -7,7 +7,7 @@ function App() {
   const skills = [
     "Python",
     "Django",
-    "React JS",
+    "React.js",
     "JavaScript",
     "HTML5",
     "CSS3",
@@ -19,76 +19,76 @@ function App() {
     {
       number: "01",
       title: "eKart",
-      category: "React JS",
-      description: "An e-commerce web application built using React JS.",
-      tech: ["React JS", "JavaScript", "CSS"],
+      category: "React.js",
+      description: "An e-commerce web application built using React.js.",
+      tech: ["React.js", "JavaScript", "CSS"],
     },
     {
       number: "02",
       title: "Color Theme Switcher",
-      category: "React JS",
+      category: "React.js",
       description: "A web application to switch between different themes.",
-      tech: ["React JS", "CSS"],
+      tech: ["React.js", "CSS"],
     },
     {
       number: "03",
       title: "Counter History",
-      category: "React JS",
+      category: "React.js",
       description: "A counter application with history tracking.",
-      tech: ["React JS", "JavaScript"],
+      tech: ["React.js", "JavaScript"],
     },
     {
       number: "04",
       title: "To-Do List App",
-      category: "React JS",
+      category: "React.js",
       description: "A task management application.",
-      tech: ["React JS", "CSS", "JavaScript"],
+      tech: ["React.js", "CSS", "JavaScript"],
     },
     {
       number: "05",
-      title: "Attendance Dashboard",
+      title: "Attendance Dashboard", link: "https://github.com/balahardik05-cloud/attendance-dashboard",
       category: "HTML & CSS",
       description: "An attendance dashboard user interface.",
       tech: ["HTML", "CSS"],
     },
     {
       number: "06",
-      title: "Chat Login",
+      title: "Chat Login", link: "https://github.com/balahardik05-cloud/chat-login",
       category: "HTML & CSS",
       description: "A modern chat login page design.",
       tech: ["HTML", "CSS"],
     },
     {
       number: "07",
-      title: "Google Form",
+      title: "Google Form", link: "https://github.com/balahardik05-cloud/google-from",
       category: "HTML & CSS",
       description: "A Google Forms inspired web form.",
       tech: ["HTML", "CSS"],
     },
     {
       number: "08",
-      title: "Login Form",
+      title: "Login Form", link: "https://github.com/balahardik05-cloud/login-from",
       category: "HTML & CSS",
       description: "A responsive login form design.",
       tech: ["HTML", "CSS"],
     },
     {
       number: "09",
-      title: "Netflix UI Clone",
+      title: "Netflix UI Clone", link: "https://github.com/balahardik05-cloud/netflix",
       category: "HTML & CSS",
       description: "A Netflix inspired streaming website interface.",
       tech: ["HTML", "CSS"],
     },
     {
       number: "10",
-      title: "Age Calculator",
+      title: "Age Calculator", link: "https://github.com/balahardik05-cloud/age-calulator",
       category: "JavaScript",
       description: "Calculate age using date of birth.",
       tech: ["HTML", "CSS", "JavaScript"],
     },
     {
       number: "11",
-      title: "Pomodoro Timer",
+      title: "Pomodoro Timer", link: "https://github.com/balahardik05-cloud/Pomodoro-Timer-Project",
       category: "JavaScript",
       description: "A productivity timer for focused work sessions.",
       tech: ["JavaScript", "HTML", "CSS"],
@@ -104,7 +104,7 @@ function App() {
 
   const categories = [
     "All",
-    "React JS",
+    "React.js",
     "HTML & CSS",
     "JavaScript",
     "Python",
@@ -153,7 +153,7 @@ function App() {
             Python Full Stack <span>Developer</span>
           </h2>
 
-          <p className="hero-description">
+          <p className="hero-description">Fresher Full Stack Developer — Open to Work in Chennai & Bengaluru. 
             I am a passionate developer interested in building
             modern, responsive and user-friendly web applications.
             I love learning new technologies and solving problems
@@ -166,11 +166,11 @@ function App() {
             </a>
 
             <a href="#contact" className="secondary-btn">
-              Contact Me
+              Contact Me</a><a href="/balasubramani-resume.pdf" download className="secondary-btn">Download Resume
             </a>
           </div>
 
-          <div className="social-links">
+          <div className="social-links"><a href="https://www.linkedin.com/in/balasubramani-d-5a2b01398/" target="_blank" rel="noreferrer">LinkedIn</a>
             <a
               href="https://github.com/balahardik05-cloud"
               target="_blank"
@@ -216,7 +216,7 @@ function App() {
               Intelligence graduate and currently pursuing MCA
               through Distance Education.
 
-              I have learned Python, Django, React JS, MySQL,
+              I have learned Python, Django, React.js, MySQL,
               HTML, CSS and JavaScript.
 
               My goal is to become a skilled Software Engineer
@@ -249,7 +249,7 @@ function App() {
               </span>
 
               <h3>{skill}</h3>
-              <p>Technical Skill</p>
+               
             </div>
           ))}
         </div>
@@ -287,7 +287,7 @@ function App() {
                   {project.number}
                 </span>
 
-                <span className="project-arrow">↗️</span>
+                {project.link && (<a className="project-arrow" href={project.link} target="_blank" rel="noreferrer" aria-label={project.title + " GitHub repository"}>View on GitHub ↗</a>)}
               </div>
 
               <span className="project-category">
@@ -321,7 +321,7 @@ function App() {
         </h2>
 
         <div className="education-card">
-          <span>2026</span>
+          <span>2026 - 2028 · Pursuing</span>
 
           <div>
             <h3>Master of Computer Applications (MCA)</h3>
@@ -330,11 +330,11 @@ function App() {
         </div>
 
         <div className="education-card">
-          <span>Completed</span>
+          <span>2023 - 2026 · Completed</span>
 
           <div>
             <h3>B.Sc. Artificial Intelligence</h3>
-            <p>ES Arts and Science College - Annamalai University</p>
+            <p>ES Arts and Science College, Villupuram - Annamalai University</p>
           </div>
         </div>
       </section>
@@ -365,7 +365,7 @@ function App() {
 
         <div className="contact-card">
           <div>
-            <span>GitHub Profile</span>
+            <span>LinkedIn Profile</span><h3>Balasubramani D</h3></div><a href="https://www.linkedin.com/in/balasubramani-d-5a2b01398/" target="_blank" rel="noreferrer">Connect on LinkedIn</a></div><div className="contact-card"><div><span>GitHub Profile</span>
             <h3>balahardik05-cloud</h3>
           </div>
 
