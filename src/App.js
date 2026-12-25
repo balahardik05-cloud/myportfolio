@@ -198,7 +198,7 @@ function App() {
             </a>
           </div>
 
-          <div className="social-links"><a href="https://www.linkedin.com/in/balasubramani-d-5a2b01398/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <div className="social-links"><a href="https://www.linkedin.com/in/balasubramani-d-a3768a288/" target="_blank" rel="noreferrer">LinkedIn</a>
             <a
               href="https://github.com/balahardik05-cloud"
               target="_blank"
@@ -393,7 +393,7 @@ function App() {
 
         <div className="contact-card">
           <div>
-            <span>LinkedIn Profile</span><h3>Balasubramani D</h3></div><a href="https://www.linkedin.com/in/balasubramani-d-5a2b01398/" target="_blank" rel="noreferrer">Connect on LinkedIn</a></div><div className="contact-card"><div><span>GitHub Profile</span>
+            <span>LinkedIn Profile</span><h3>Balasubramani D</h3></div><a href="https://www.linkedin.com/in/balasubramani-d-a3768a288/" target="_blank" rel="noreferrer">Connect on LinkedIn</a></div><div className="contact-card"><div><span>GitHub Profile</span>
             <h3>balahardik05-cloud</h3>
           </div>
 
