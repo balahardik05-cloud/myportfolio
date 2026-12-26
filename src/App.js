@@ -159,6 +159,7 @@ function App() {
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#contact">Contact</a>
         </div>
@@ -256,6 +257,9 @@ function App() {
               <p><strong>Degree:</strong> B.Sc. Artificial Intelligence</p>
               <p><strong>Current Study:</strong> MCA</p>
               <p><strong>Career:</strong> Software Development</p>
+              <p><strong>Location:</strong> Villupuram, Tamil Nadu</p>
+              <p><strong>Availability:</strong> Immediate Joiner</p>
+              <p><strong>Preferred:</strong> Chennai, Bengaluru, Remote</p>
             </div>
           </div>
         </div>
@@ -333,11 +337,22 @@ function App() {
               </div>
 
               <div className="project-status">
-                Personal Project
+                {["01","02","03","04"].includes(project.number) ? "⭐ Featured Project" : "Practice Project"}
+                {project.title === "Expense Tracker" && (<> · <a href="https://react-expense-tracker-inky-rho.vercel.app" target="_blank" rel="noreferrer">Live Demo ↗</a></>)}
               </div>
             </div>
           ))}
         </div>
+      </section>
+
+      {/* EXPERIENCE */}
+      <section id="experience" className="section education">
+        <p className="section-label">MY JOURNEY</p>
+        <h2 className="section-title">Experience & <span>Training</span></h2>
+        <div className="education-card"><span>Jun - Dec 2026</span><div><h3>Full Stack Developer Training</h3><p>Coderz Academy, Panruti — Python, Django, React.js, MySQL. Built full stack projects with authentication, REST APIs and CRUD operations.</p></div></div>
+        <div className="education-card"><span>Jan - Feb 2026</span><div><h3>Web Development Intern</h3><p>Pondy IT Solutions — Developed responsive web pages using HTML, CSS and JavaScript.</p></div></div>
+        <div className="education-card"><span>Jun 2024</span><div><h3>Advanced Python Intern</h3><p>VEI Technologies, Chennai — Python programming and application development.</p></div></div>
+        <div className="education-card"><span>Certifications</span><div><h3>Infosys Springboard & Great Learning</h3><p>Python for Data Science, Data Visualisation using Python, Introduction to Data Science, Data Science Foundations.</p></div></div>
       </section>
 
       {/* EDUCATION */}
