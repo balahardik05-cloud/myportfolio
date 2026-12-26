@@ -370,7 +370,7 @@ function App() {
       <section id="language" className="section skills">
         <div className="container">
           <h2 className="section-title"><span>Language</span></h2>
-          <p>Tamil - Native</p><p>English - Basic</p>
+          <p>Tools: VS Code, Eclipse, Git, GitHub, Postman, PyCharm</p><p>Tamil - Native</p><p>English - Basic</p>
         </div>
       </section>
       <section id="contact" className="section contact">
