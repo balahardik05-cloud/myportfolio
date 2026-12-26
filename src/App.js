@@ -199,17 +199,17 @@ function App() {
             </a>
           </div>
 
-          <div className="social-links"><a href="https://www.linkedin.com/in/balasubramani-d-fullstack/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <div className="social-links"><a href="https://www.linkedin.com/in/balasubramani-d-fullstack/" target="_blank" rel="noreferrer">in LinkedIn</a>
             <a
               href="https://github.com/balahardik05-cloud"
               target="_blank"
               rel="noreferrer"
             >
-              GitHub ↗️
+              🐙 GitHub ↗
             </a>
 
             <a href="mailto:balahardik05@gmail.com">
-              Email ↗️
+              ✉️ Email ↗
             </a>
           </div>
         </div>
@@ -402,7 +402,7 @@ function App() {
           </div>
 
           <a href="mailto:balahardik05@gmail.com">
-            Send Email ↗️
+            Send ✉️ Email ↗
           </a>
         </div>
 
@@ -417,7 +417,7 @@ function App() {
             target="_blank"
             rel="noreferrer"
           >
-            Visit GitHub ↗️
+            Visit 🐙 GitHub ↗
           </a>
         </div>
       </section>
