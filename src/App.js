@@ -46,6 +46,13 @@ function App() {
     },
     {
       number: "05",
+      title: "Wedding Invitation Website", link: "https://spontaneous-puffpuff-9c244e.netlify.app",
+      category: "HTML & CSS",
+      description: "Live wedding invitation website with couple details, reception and muhurtham schedule, venues and guest guide. Deployed on Netlify.",
+      tech: ["HTML", "CSS", "JavaScript"],
+    },
+    {
+      number: "06",
       title: "eKart",
       category: "React.js",
       description: "An e-commerce web application built using React.js.",
