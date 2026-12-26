@@ -216,7 +216,7 @@ function App() {
 
         <div className="hero-image">
           <div className="profile-circle">
-            <div className="profile-initials">BD</div>
+            <img src="/profile.jpg" alt="Balasubramani D" style={{width:"100%",height:"100%",objectFit:"cover",borderRadius:"50%"}} />
           </div>
 
           <div className="floating-card">
