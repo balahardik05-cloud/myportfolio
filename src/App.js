@@ -245,7 +245,7 @@ function App() {
         <p className="section-label">GET TO KNOW ME</p>
 
         <h2 className="section-title">
-          About <span>Me</span>
+          <span>Summary</span>
         </h2>
 
         <div className="about-card">
@@ -278,30 +278,31 @@ function App() {
           </div>
         </div>
       </section>
-
-      {/* SKILLS */}
-      <section id="skills" className="section skills">
-        <p className="section-label">MY TECHNICAL EXPERTISE</p>
+      <section id="education" className="section education">
+        <p className="section-label">MY LEARNING JOURNEY</p>
 
         <h2 className="section-title">
-          My <span>Skills</span>
+          My <span>Education</span>
         </h2>
 
-        <div className="skills-grid">
-          {skills.map((skill, index) => (
-            <div className="skill-card" key={skill}>
-              <span className="skill-number">
-                0{index + 1}
-              </span>
+        <div className="education-card">
+          <span>2026 - 2028 · Pursuing</span>
 
-              <h3>{skill}</h3>
-               
-            </div>
-          ))}
+          <div>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p>Bharathidasan University - Distance Education</p>
+          </div>
+        </div>
+
+        <div className="education-card">
+          <span>2023 - 2026 · Completed</span>
+
+          <div>
+            <h3>B.Sc. Artificial Intelligence</h3>
+            <p>ES Arts and Science College, Villupuram - Annamalai University</p>
+          </div>
         </div>
       </section>
-
-      {/* PROJECTS */}
       <section id="projects" className="section projects">
         <p className="section-label">WHAT I HAVE BUILT</p>
 
@@ -358,45 +359,20 @@ function App() {
           ))}
         </div>
       </section>
-
-      {/* EXPERIENCE */}
       <section id="experience" className="section education">
         <p className="section-label">MY JOURNEY</p>
-        <h2 className="section-title">Experience & <span>Training</span></h2>
+        <h2 className="section-title">Internship & <span>Course</span></h2>
         <div className="education-card"><span>Jun - Dec 2026</span><div><h3>Full Stack Developer Training</h3><p>Coderz Academy, Panruti — Python, Django, React.js, MySQL. Built full stack projects with authentication, REST APIs and CRUD operations.</p></div></div>
         <div className="education-card"><span>Jan - Feb 2026</span><div><h3>Web Development Intern</h3><p>Pondy IT Solutions — Developed responsive web pages using HTML, CSS and JavaScript.</p></div></div>
         <div className="education-card"><span>Jun 2024</span><div><h3>Advanced Python Intern</h3><p>VEI Technologies, Chennai — Python programming and application development.</p></div></div>
         <div className="education-card"><span>Certifications</span><div><h3>Infosys Springboard & Great Learning</h3><p>Python for Data Science, Data Visualisation using Python, Introduction to Data Science, Data Science Foundations.</p></div></div>
       </section>
-
-      {/* EDUCATION */}
-      <section id="education" className="section education">
-        <p className="section-label">MY LEARNING JOURNEY</p>
-
-        <h2 className="section-title">
-          My <span>Education</span>
-        </h2>
-
-        <div className="education-card">
-          <span>2026 - 2028 · Pursuing</span>
-
-          <div>
-            <h3>Master of Computer Applications (MCA)</h3>
-            <p>Bharathidasan University - Distance Education</p>
-          </div>
-        </div>
-
-        <div className="education-card">
-          <span>2023 - 2026 · Completed</span>
-
-          <div>
-            <h3>B.Sc. Artificial Intelligence</h3>
-            <p>ES Arts and Science College, Villupuram - Annamalai University</p>
-          </div>
+      <section id="language" className="section skills">
+        <div className="container">
+          <h2 className="section-title"><span>Language</span></h2>
+          <p>Tamil - Native</p><p>English - Basic</p>
         </div>
       </section>
-
-      {/* CONTACT */}
       <section id="contact" className="section contact">
         <p className="section-label">LET'S CONNECT</p>
 
