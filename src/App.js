@@ -46,6 +46,13 @@ function App() {
     },
     {
       number: "05",
+      title: "Bala AI Chat", link: "https://bala-ai-chat.vercel.app",
+      category: "Python",
+      description: "AI chatbot built with Gemini API and deployed on Vercel. Answers in English and Tanglish.",
+      tech: ["JavaScript", "Gemini API", "Vercel"],
+    },
+    {
+      number: "06",
       title: "Wedding Invitation Website", link: "https://spontaneous-puffpuff-9c244e.netlify.app",
       category: "HTML & CSS",
       description: "Live wedding invitation website with couple details, reception and muhurtham schedule, venues and guest guide. Deployed on Netlify.",
